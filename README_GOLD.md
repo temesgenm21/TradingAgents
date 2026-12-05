@@ -93,6 +93,7 @@ python -m tradingagents.gold.cli forecast \
 - [Agent roles, collaboration and boundaries](docs/gold/ARCHITECTURE.md)
 - [Replay, baselines, metrics and acceptance criteria](docs/gold/BENCHMARKS.md)
 - [Canonical evidence and feature schemas](docs/gold/SCHEMAS.md)
+- [Completed checks and live-provider limitations](docs/gold/VALIDATION.md)
 
 ```bash
 python -m tradingagents.gold.cli benchmark \
