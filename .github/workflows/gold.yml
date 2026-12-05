@@ -1,0 +1,25 @@
+name: Gold workflow
+on:
+  push:
+    branches: ['codex/gold-purchasing']
+  pull_request:
+    paths:
+      - 'tradingagents/gold/**'
+      - 'gold_tests/**'
+      - 'requirements-gold.txt'
+      - '.github/workflows/gold.yml'
+jobs:
+  gold:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.11', '3.13']
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -r requirements-gold.txt pytest ruff
+      - run: python -m pytest gold_tests -q
+      - run: ruff check tradingagents/gold gold_tests
+      - run: python -m tradingagents.gold.cli demo --out gold-runs/ci-demo

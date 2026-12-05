@@ -1,0 +1,8 @@
+{
+  "timezone": "Africa/Addis_Ababa",
+  "snapshot_hour": 14,
+  "horizon_days": 30,
+  "quote": "mid",
+  "max_staleness_seconds": 60,
+  "excluded_dates": []
+}

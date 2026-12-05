@@ -1,0 +1,9 @@
+# Minimal gold workflow; install from the checkout without the generic stock CLI.
+numpy>=1.26,<3
+pandas>=2.2,<4
+scikit-learn>=1.5,<2
+langgraph>=1.0,<2
+langchain-openai>=1.0,<2
+python-dotenv>=1.0,<2
+requests>=2.32,<3
+httpx>=0.27,<1

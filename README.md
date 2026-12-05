@@ -1,3 +1,5 @@
+> **Gold purchasing fork:** start with [README_GOLD.md](README_GOLD.md) for the USD/g, 30-calendar-day forecasting workflow, OpenRouter/Codex account support, data sources and replay benchmarks. The original upstream documentation follows.
+
 <p align="center">
   <img src="tradingagents/assets/tauric-logo.svg" width="60%" alt="Tauric Research">
 </p>

@@ -221,3 +221,10 @@ __marimo__/
 # Enterprise env file (secrets) and generated run reports
 .env.enterprise
 reports/
+# Gold run artifacts, licensed data and account credentials stay local.
+gold-runs/
+gold-data/
+.auth/
+.gold-auth/
+auth.json
+.env.gold
